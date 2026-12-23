@@ -14,9 +14,7 @@ Busco mi primera oportunidad como **Analista SOC Junior** o **Soporte IT**.
 <a href="https://github.com/jesicaacosta">
   <img src="https://img.shields.io/badge/GitHub-Repositorios-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="https://www.tiktok.com/@jesidaiq">
-  <img src="https://img.shields.io/badge/TikTok-@jesidaiq-332b48?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
-</a>
+
 
 </div>
 
