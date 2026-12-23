@@ -1,180 +1,90 @@
 <div align="center">
 
-<img src="./assets/banner-jesica.svg" width="100%" alt="Banner ilustrado de Jesica Acosta: tecnología, desarrollo web y ciberdefensa" />
+# Jesica Acosta
+
+**Técnica Universitaria en Programación (UTN)** · **Estudiante de Lic. en Ciberdefensa (FADENA)**  
+Enfocada en ciberseguridad defensiva, infraestructura y soporte IT.  
+Busco mi primera oportunidad como **Analista SOC Junior** o **Soporte IT**.
+
+<br/>
 
 <a href="https://www.linkedin.com/in/jesicadaiana">
-  <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Jesica%20Acosta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://github.com/jesicaacosta">
   <img src="https://img.shields.io/badge/GitHub-Repositorios-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-
-<br/><br/>
-
-<a href="#sobre-mí">Sobre mí</a> ·
-<a href="#áreas-de-interés-y-práctica">Áreas</a> ·
-<a href="#proyectos-destacados">Proyectos</a> ·
-<a href="#herramientas">Herramientas</a> ·
-<a href="#contacto">Contacto</a>
+<a href="https://www.tiktok.com/@jesidaiq">
+  <img src="https://img.shields.io/badge/TikTok-@jesidaiq-332b48?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+</a>
 
 </div>
 
 ---
 
-![Separador animado](./assets/divisor-animado.svg)
+### Sobre mí
 
-![Sobre mí](./assets/titulo-sobre-mi.svg)
+Soy **Técnica Universitaria en Programación (UTN)** y curso primer año de la **Licenciatura en Ciberdefensa (FADENA)**.
 
-Soy estudiante de **Licenciatura en Ciberdefensa** y trabajo como freelancer creando y personalizando sitios web. Mi recorrido combina formación académica, práctica técnica y proyectos para clientes.
+Estoy orientando mi perfil hacia la **defensa de sistemas y el soporte técnico**, construyendo bases sólidas en sistemas operativos, redes, gestión de incidentes (ITIL) y análisis de datos. Actualmente me dedico a practicar en entornos de laboratorio (máquinas virtuales) y documentar mi aprendizaje.
 
-Me interesa comprender cómo funcionan los sistemas de punta a punta: bases de datos, redes, infraestructura, aplicaciones y seguridad.
+* **Idiomas:** Español (nativo) · Inglés (en formación — Inglés I aprobado).
 
-En mis trabajos web utilizo **Claude y ChatGPT** como asistentes para explorar y generar código. Mi aporte incluye revisar lo generado, adaptarlo a los requisitos, ajustar el diseño y el funcionamiento, probar y perfeccionar el resultado. La IA es parte de mi flujo de trabajo, no una afirmación de que desarrollo todo desde cero.
+---
 
-![Separador animado](./assets/divisor-animado.svg)
+### Áreas de formación y práctica
 
-![Áreas de interés y práctica](./assets/titulo-areas.svg)
+| Área | En qué estoy trabajando |
+| :--- | :--- |
+| **Ciberdefensa y SOC** | Fundamentos de seguridad informática, concientización y primeros pasos en análisis de eventos/logs. |
+| **Soporte IT y Gestión** | Gestión de Servicios de Información (ITIL), mesa de ayuda y gestión de incidentes. |
+| **Redes e Infraestructura** | Conceptos básicos de telecomunicaciones, protocolos, puertos y prácticas iniciales en Packet Tracer. |
+| **Sistemas y Datos** | Sistemas Operativos (Windows/Linux), consultas SQL, SQLite y bases de Python. |
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ Ciberseguridad y ciberdefensa</h3>
-      Formación en fundamentos de seguridad informática, prevención y análisis.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 Redes e infraestructura</h3>
-      Conceptos de telecomunicaciones, topologías y prácticas de conectividad con Cisco Packet Tracer.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗄️ Bases de datos</h3>
-      Consultas SQL, conceptos de bases de datos relacionales y práctica con SQLite.
-    </td>
-    <td width="50%" valign="top">
-      <h3>💻 Desarrollo web freelance</h3>
-      Creación, personalización, revisión y publicación de sitios web.
-    </td>
-  </tr>
-</table>
+---
 
-![Separador animado](./assets/divisor-animado.svg)
+### Proyecto destacado
 
-![Proyectos destacados](./assets/titulo-proyectos.svg)
+#### ⌁ [JArg](https://github.com/jesicaacosta/JARG)
+Proyecto académico orientado a ciberseguridad defensiva (en etapa de diseño y desarrollo). Explora conceptos para reconocer posibles datos sensibles en texto y revisar indicadores básicos en URLs.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>✦ MísticaLab</h3>
-      <p>Proyecto independiente de diseño y venta de indumentaria estampada. Incluye identidad de marca, catálogo y desarrollo de una experiencia web para presentar los productos.</p>
-      <p>
-        <a href="https://misticalab.netlify.app/">
-          <img src="https://img.shields.io/badge/Visitar%20sitio-MísticaLab-b4a380?style=for-the-badge" alt="Visitar MísticaLab" />
-        </a>
-        <a href="https://github.com/jesicaacosta/misticalab">
-          <img src="https://img.shields.io/badge/Repositorio-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio MísticaLab" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⌁ JArg</h3>
-      <p>Proyecto académico orientado a ciberseguridad, actualmente en etapa de diseño y desarrollo. La idea explora recursos de apoyo para reconocer posibles datos sensibles y revisar indicadores en URLs.</p>
-      <p>
-        <a href="https://github.com/jesicaacosta/JARG">
-          <img src="https://img.shields.io/badge/Repositorio-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio JArg" />
-        </a>
-      </p>
-      <p><sub>En desarrollo. No es una herramienta de seguridad validada ni debe utilizarse para proteger entornos productivos.</sub></p>
-    </td>
-  </tr>
-</table>
+> *Estado: en desarrollo. Proyecto educativo, no validado para entornos productivos.*
 
-<details>
-  <summary><strong>🔍 Más sobre MísticaLab</strong></summary>
+*(En mis repositorios también podés encontrar prácticas de SQL y ejercicios de programación).*
 
-  MísticaLab es un proyecto real en el que trabajo sobre la presentación digital de una marca de indumentaria. El sitio reúne decisiones de diseño, organización de contenidos y desarrollo web. Es una muestra de mi trabajo freelance y de cómo utilizo herramientas de IA dentro del proceso de creación y revisión.
+---
 
-  <a href="https://misticalab.netlify.app/">Abrir el sitio</a>
-</details>
-
-<details>
-  <summary><strong>🧪 Más sobre JArg</strong></summary>
-
-  JArg es una iniciativa académica que estoy diseñando y desarrollando para explorar conceptos de ciberseguridad aplicada. Entre las ideas consideradas están la revisión heurística de URLs y la detección/enmascarado de posibles datos sensibles en textos.
-
-  El alcance, las funciones y las validaciones siguen en proceso; por eso no lo presento como un producto terminado.
-</details>
-
-![Separador animado](./assets/divisor-animado.svg)
-
-![Herramientas](./assets/titulo-herramientas.svg)
+### Stack y herramientas
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,sqlite,vscode,github,git&perline=8" alt="HTML, CSS, JavaScript, Python, SQLite, VS Code, GitHub y Git" />
+<img src="https://skillicons.dev/icons?i=python,sqlite,linux,git,github,vscode,html,css&perline=8" alt="Python, SQLite, Linux, Git, GitHub, VS Code, HTML y CSS" />
 
 <br/><br/>
 
-<a href="https://claude.ai/"><img src="./assets/badge-claude.svg" alt="Claude" /></a>
-<a href="https://chatgpt.com/"><img src="./assets/badge-chatgpt.svg" alt="ChatGPT" /></a>
-<a href="https://www.netacad.com/cisco-packet-tracer"><img src="./assets/badge-packet-tracer.svg" alt="Cisco Packet Tracer" /></a>
+<img src="https://img.shields.io/badge/CISCO%20PACKET%20TRACER-332b48?style=for-the-badge&labelColor=1b1a29" alt="Cisco Packet Tracer" />
+<img src="https://img.shields.io/badge/SQL%20%2F%20SQLITE-49334e?style=for-the-badge&labelColor=1b1a29" alt="SQL y SQLite" />
+<img src="https://img.shields.io/badge/ITIL%20%2F%20GSI-554064?style=for-the-badge&labelColor=1b1a29" alt="ITIL" />
+<img src="https://img.shields.io/badge/VIRTUALIZACIÓN%20(VMs)-765078?style=for-the-badge&labelColor=1b1a29" alt="Virtualización" />
 
 </div>
 
-<sub>Estas herramientas reflejan mi formación y práctica actual. El nivel de experiencia varía según la tecnología.</sub>
-
-![Separador animado](./assets/divisor-animado.svg)
-
-![Actualmente aprendiendo](./assets/titulo-aprendiendo.svg)
+<br/>
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/01-CIBERDEFENSA-332b48?style=for-the-badge&labelColor=1b1a29" alt="Ciberdefensa" />
-<img src="https://img.shields.io/badge/02-BASES%20DE%20DATOS-49334e?style=for-the-badge&labelColor=1b1a29" alt="Bases de datos" />
-<img src="https://img.shields.io/badge/03-REDES%20E%20INFRAESTRUCTURA-554064?style=for-the-badge&labelColor=1b1a29" alt="Redes e infraestructura" />
-<img src="https://img.shields.io/badge/04-DESARROLLO%20WEB-765078?style=for-the-badge&labelColor=1b1a29" alt="Desarrollo web" />
-
+<sub>En formación continua · Nivel junior / inicial en redes y Python</sub>
 </div>
 
-- Ciberdefensa y fundamentos de seguridad informática.
-- Bases de datos relacionales, SQL y SQLite.
-- Redes, telecomunicaciones y simulaciones con Packet Tracer.
-- Desarrollo web, publicación y mantenimiento de sitios.
-- Uso crítico de herramientas de IA en procesos de desarrollo.
+---
 
-![Separador animado](./assets/divisor-animado.svg)
+### Próximos pasos (roadmap de práctica)
 
-![Actividad en GitHub](./assets/titulo-actividad.svg)
+- [ ] Laboratorio básico con 2 VMs (generación y lectura de logs).
+- [ ] Primer script simple en Python para leer un archivo de logs y contar intentos fallidos de acceso.
+- [ ] Writeups documentados de salas iniciales de TryHackMe / Blue Team Labs.
 
-<div align="center">
-
-<a href="https://github.com/jesicaacosta?tab=repositories">
-  <img src="https://img.shields.io/badge/Explorar%20mis%20repositorios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explorar repositorios" />
-</a>
-
-</div>
-
-<details>
-  <summary><strong>📌 Qué vas a encontrar en mis repositorios</strong></summary>
-
-  Prácticas de programación, ejercicios de bases de datos, proyectos web y experiencias de aprendizaje. Algunos repositorios son trabajos académicos o experimentales y pueden estar incompletos.
-</details>
-
-![Separador animado](./assets/divisor-animado.svg)
-
-![Contacto](./assets/titulo-contacto.svg)
+---
 
 <div align="center">
-
-<a href="https://www.linkedin.com/in/jesicadaiana">
-  <img src="https://img.shields.io/badge/LinkedIn-Jesica%20Acosta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Jesica" />
-</a>
-<a href="https://github.com/jesicaacosta">
-  <img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github&logoColor=white" alt="Perfil de GitHub" />
-</a>
-
-<br/><br/>
-
-<sub>Aprender · Construir · Probar · Mejorar</sub>
-
+  <a href="https://github.com/jesicaacosta?tab=repositories">Ver todos los repositorios</a>
 </div>
